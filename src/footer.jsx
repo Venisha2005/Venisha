@@ -16,8 +16,9 @@ export default function Footer() {
 </span>
 
 
-
+<img src="/images/logo.svg" alt="signature" class="logo-img" />
           <span className="brand-name">Brington</span>
+          
         </div>
 
         <div className="links">
@@ -44,7 +45,8 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <p>© 2035 by Brington Inc</p>
-        <p>Built with love and caffeine by </p>
+        <p>Built with love and caffeine by </p> 
+        <img src="/images/signature.svg" alt="signature" class="signature-img" />
       </div>
     </footer>
   );

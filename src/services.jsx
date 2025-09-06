@@ -11,8 +11,9 @@ export default function Services() {
     >
       <div className="services-overlay">
         <p className="services-intro">
-          Explore our services and see how we can help you build better products.
+          Accomplish Anything in Developing
         </p>
+       <p className="paragraph">This is the space to introduce the Services section. Briefly describe the types of services offered and highlight any special benefits or features</p>
 
         <div className="services-content">
           <div className="services-list left">
@@ -42,7 +43,7 @@ export default function Services() {
 function ServiceItem({ text }) {
   return (
     <div className="service-item">
-      <span className="checkmark">✔</span>
+      <span className="checkmark">+</span>
       <span>{text}</span>
     </div>
   );

@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./password.css";
 
 const STORAGE_KEY = "app:guestAuthorized";
-const DEMO_PASSWORD = "brington123";
+const DEMO_PASSWORD = "venisha";
 
 export default function PasswordGate({ onSuccess = () => {} }) {
   const [enteredPassword, setEnteredPassword] = useState("");

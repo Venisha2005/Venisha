@@ -132,3 +132,16 @@
     max-width: 360px;
   }
 }
+
+.services-intro {
+  font-size: 50px;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+}
+.paragraph{
+  font-size: 20px;
+  color: white;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center\;
+}
